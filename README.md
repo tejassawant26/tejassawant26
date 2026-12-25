@@ -5,6 +5,10 @@
 
 ### Data Science Student | Machine Learning | Deep Learning | AI
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=MSc+Data+Science+Student;Machine+Learning+Enthusiast;Deep+Learning+Explorer;Building+AI-Powered+Applications" />
+</p>
+
 Building intelligent solutions through data, machine learning, and AI.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/tejas-sawant-64991226b)
