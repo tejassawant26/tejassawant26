@@ -66,43 +66,99 @@ Building intelligent solutions through data, machine learning, and AI.
 
 ## 🚀 Featured Projects
 
-### 1. Student Performance Predictor
 
-Machine Learning application that predicts student academic performance using XGBoost.
+<h2 align="center">🚀 Featured Projects</h2>
 
-- XGBoost-based prediction model.
-- Interactive Streamlit dashboard.
-- Supabase authentication.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-[View Repository](https://github.com/tejassawant26/student-grade-predictor)
+<h3 align="center">🎓 Student Performance Predictor</h3>
 
-### 2. DriveSense AI
+<p align="center">
+An ML-powered application that predicts student academic performance using XGBoost.
+</p>
 
-AI-powered driver monitoring system for detecting drowsiness.
+<p align="center">
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/XGBoost-EC6B23?style=flat"/>
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white"/>
+<img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat&logo=supabase&logoColor=white"/>
+</p>
 
-- CNN-based computer vision.
-- Eye Aspect Ratio (EAR) and Mouth Aspect Ratio (MAR).
-- OpenCV and MediaPipe.
-- Flask application.
+<p align="center">
+<a href="https://github.com/tejassawant26/student-grade-predictor">
+<img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github"/>
+</a>
+</p>
 
-[View Repository](https://github.com/tejassawant26/DriveSense-AI)
+</td>
+<td width="50%" valign="top">
 
-### 3. Braille Recognition System
+<h3 align="center">🚗 DriveSense AI</h3>
 
-Deep Learning application for recognizing Braille characters.
+<p align="center">
+An AI-powered driver monitoring system that detects drowsiness and facial movements in real time.
+</p>
 
-- CNN-based image classification.
-- TensorFlow implementation.
-- Recognition of A–Z Braille characters.
+<p align="center">
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white"/>
+<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white"/>
+<img src="https://img.shields.io/badge/Flask-000000?style=flat&logo=flask"/>
+</p>
 
-### 4. AI Dashboard Builder
+<p align="center">
+<a href="https://github.com/tejassawant26/DriveSense-AI">
+<img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github"/>
+</a>
+</p>
 
-Interactive application for exploring datasets using AI.
+</td>
+</tr>
 
-- CSV and Excel file support.
-- Data processing using Pandas.
-- Interactive Plotly visualizations.
-- Natural-language-based data exploration.
+<tr>
+<td width="50%" valign="top">
+
+<h3 align="center">⠿ Braille Recognition System</h3>
+
+<p align="center">
+A deep learning application that recognizes Braille characters from images.
+</p>
+
+<p align="center">
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white"/>
+<img src="https://img.shields.io/badge/CNN-Deep_Learning-blue?style=flat"/>
+</p>
+
+<p align="center">
+<b>Repository link to be added</b>
+</p>
+
+</td>
+<td width="50%" valign="top">
+
+<h3 align="center">📊 AI Dashboard Builder</h3>
+
+<p align="center">
+An interactive application for dataset exploration and natural-language-based data analysis.
+</p>
+
+<p align="center">
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white"/>
+<img src="https://img.shields.io/badge/Plotly-3F4F75?style=flat&logo=plotly&logoColor=white"/>
+</p>
+
+<p align="center">
+<b>Repository link to be added</b>
+</p>
+
+</td>
+</tr>
+</table>
 
 ---
 
