@@ -134,6 +134,13 @@ Interactive application for exploring datasets using AI.
 
 ---
 
+## 🐍 Contribution Graph
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/tejassawant26/tejassawant26/output/github-contribution-grid-snake.svg" alt="Contribution Snake Animation" />
+</div>
+
+
 ## 🤝 Connect With Me
 
 <p align="left">
