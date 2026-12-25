@@ -217,3 +217,13 @@ An interactive application for dataset exploration and natural-language-based da
 **"Learning. Building. Innovating with Data & AI."**
 
 </div>
+
+---
+
+<div align="center">
+
+### 👀 Profile Visitors
+
+<img src="https://komarev.com/ghpvc/?username=tejassawant26&label=Profile%20Views&color=0e75b6&style=for-the-badge" />
+
+</div>
