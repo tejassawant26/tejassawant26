@@ -1,6 +1,10 @@
 
 <div align="center">
 
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=180&section=header&text=TEJAS%20SAWANT&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Data%20Science%20%7C%20Machine%20Learning%20%7C%20AI&descSize=16&descAlignY=60" />
+</div>
+
 # Hey, I'm Tejas Sawant 👋
 
 ### Data Science Student | Machine Learning | Deep Learning | AI
